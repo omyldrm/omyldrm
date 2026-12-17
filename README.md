@@ -73,6 +73,7 @@
 | 🤝 [**helpinghands**](https://github.com/omyldrm/helpinghands) | Web app for registering volunteers and tracking which events they joined | Java · Spring Boot |
 | 📝 [**Node-it**](https://github.com/omyldrm/Node-it) | Lightweight, minimalist Notion alternative for note-taking | JavaScript |
 | 🖥️ [**linux-process-monitor**](https://github.com/omyldrm/linux-process-monitor) | Bash script that displays and monitors system processes | Bash |
+| 👗 [**kern.**](https://github.com/omyldrm/kern) | Niche fashion social platform: photo/video-first, with a league-based aesthetic competition instead of follower counts or DMs | Next.js · TypeScript · PostgreSQL · Prisma |
  
 ### 📈 Right now
  
